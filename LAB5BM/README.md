@@ -1,6 +1,6 @@
-Họ tên: Nguyễn Hoàng Kỳ
-Mssv: 1150080023
-LAB 5: HÀM BĂM – CHỨNG CHỈ SỐ – BCRYPT
+Họ tên: Nguyễn Hoàng Kỳ <br>
+Mssv: 1150080023 <br>
+LAB 5: HÀM BĂM – CHỨNG CHỈ SỐ – BCRYPT <br>
 
 Các tình huống đã thực hiện 
 - HÀM BĂM MD5
